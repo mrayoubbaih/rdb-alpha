@@ -126,3 +126,17 @@ npm test
 __vsc_prompt_cmd_original
 __vsc_prompt_cmd_original
 cd freeCodeCamp
+ls --color=auto
+npm test
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+cat test/30.test.js
+__vsc_prompt_cmd_original
+ls --color=auto
+cat test/1000.test.js test/100.test.js test/1010.test.js test/1020.test.js test/1030.test.js test/1040.test.js test/1050.test.js test/1055.test.js test/1060.test.js test/1065.test.js test/1070.test.js test/1080.test.js test/1090.test.js test/10.test.js test/1100.test.js test/110.test.js test/1110.test.js test/1120.test.js test/1130.test.js test/1135.test.js test/1150.test.js test/1170.test.js test/1190.test.js test/1195.test.js test/1200.test.js test/120.test.js test/1210.test.js test/1215.test.js test/1220.test.js test/1230.test.js test/1240.test.js test/1250.test.js test/1260.test.js test/1270.test.js test/1275.test.js test/1280.test.js test/1290.test.js test/1300.test.js test/130.test.js test/1310.test.js test/1315.test.js test/1320.test.js test/1330.test.js test/1340.test.js test/1350.test.js test/1360.test.js test/1370.test.js test/1380.test.js test/1390.test.js test/1400.test.js test/1405.test.js test/140.test.js test/1410.test.js test/1415.test.js test/1420.test.js test/1430.test.js test/1440.test.js test/1445.test.js test/1450.test.js test/1460.test.js test/1470.test.js test/1475.test.js test/1480.test.js test/1490.test.js test/1500.test.js test/150.test.js test/1510.test.js test/1520.test.js test/1530.test.js test/160.test.js test/170.test.js test/180.test.js test/181.test.js test/182.test.js test/183.test.js test/184.test.js test/185.test.js test/190.test.js test/200.test.js test/20.test.js test/210.test.js test/220.test.js test/230.test.js test/240.test.js test/250.test.js test/260.test.js test/270.test.js test/280.test.js test/285.test.js test/290.test.js test/300.test.js test/30.test.js test/310.test.js test/320.test.js test/330.test.js test/340.test.js test/350.test.js test/360.test.js test/370.test.js test/380.test.js test/390.test.js test/400.test.js test/40.test.js test/410.test.js test/420.test.js test/430.test.js test/440.test.js test/450.test.js test/460.test.js test/470.test.js test/480.test.js test/490.test.js test/500.test.js test/50.test.js test/510.test.js test/520.test.js test/530.test.js test/540.test.js test/550.test.js test/560.test.js test/570.test.js test/580.test.js test/585.test.js test/590.test.js test/5.test.js test/600.test.js test/60.test.js test/610.test.js test/620.test.js test/630.test.js test/640.test.js test/650.test.js test/660.test.js test/670.test.js test/680.test.js test/690.test.js test/700.test.js test/70.test.js test/710.test.js test/720.test.js test/730.test.js test/740.test.js test/750.test.js test/755.test.js test/760.test.js test/770.test.js test/780.test.js test/790.test.js test/800.test.js test/80.test.js test/850.test.js test/860.test.js test/870.test.js test/880.test.js test/890.test.js test/900.test.js test/90.test.js test/910.test.js test/920.test.js test/930.test.js test/940.test.js test/950.test.js test/960.test.js test/970.test.js test/980.test.js test/990.test.js test/utils.js
+cat server.js
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+pwd
